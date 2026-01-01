@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="id" version="3.0" prefix="rendition: http://www.idpf.org/vocab/rendition/#">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <meta property="dcterms:modified">2026-01-01T20:27:05Z</meta>
+    <meta name="generator" content="Ebook-lib 0.19.0"/>
+    <dc:identifier id="id">20260101202705</dc:identifier>
+    <dc:title>गोधूलि संसार</dc:title>
+    <dc:language>ne</dc:language>
+    <dc:creator id="creator">शङ्कर लामिछाने</dc:creator>
+    <dc:date>2026-01-01T20:27:05Z</dc:date>
+    <dc:publisher>Sahityaras</dc:publisher>
+    <meta name="source_publisher" content="बुक हिल पब्लिकेसन (शङ्कर लामिछाने)"></meta>
+    <meta name="source_edition" content="प्रथम"></meta>
+    <meta name="source_year" content="२०७५"></meta>
+    <meta name="source_isbn" content=""></meta>
+    <meta name="book_about" content="&quot;गोधुली संसार&quot; मानव अनुभव र अस्तित्वको प्रतिबिम्बको अन्वेषण गर्ने निबन्धहरूको गहन संग्रह हो। यो पुस्तक यसको आधुनिकतावादी शैली र नेपाली समाजमा गीतात्मक अन्तर्दृष्टिका लागि परिचित छ।"></meta>
+    <meta name="book_genre" content="निबन्धसङ्ग्रह"></meta>
+    <meta name="book_slug" content="godhuli-sansar"></meta>
+    <meta name="cover" content="cover-img"></meta>
+  </metadata>
+  <manifest>
+    <item href="styles/global.css" id="static_0" media-type="text/css"/>
+    <item href="images/cover.jpg" id="cover-img" media-type="image/jpeg" properties="cover-image"/>
+    <item href="cover.xhtml" id="cover" media-type="application/xhtml+xml"/>
+    <item href="text/coverpage.xhtml" id="chapter_0" media-type="application/xhtml+xml"/>
+    <item href="fonts/BhotoSerifDevanagari-VF.ttf" id="static_1" media-type="application/font-sfnt"/>
+    <item href="text/titlepage.xhtml" id="chapter_1" media-type="application/xhtml+xml"/>
+    <item href="images/saras_logo.png" id="static_2" media-type="image/png"/>
+    <item href="text/copyrightpage.xhtml" id="chapter_2" media-type="application/xhtml+xml"/>
+    <item href="text/tocpage.xhtml" id="chapter_3" media-type="application/xhtml+xml"/>
+    <item href="text/rachanaharuka-sambandhama.xhtml" id="chapter_4" media-type="application/xhtml+xml"/>
+    <item href="text/anubhav-ra-jivan.xhtml" id="chapter_5" media-type="application/xhtml+xml"/>
+    <item href="text/antarikshyako-goreto.xhtml" id="chapter_6" media-type="application/xhtml+xml"/>
+    <item href="text/antim-paat-pani-jharcha.xhtml" id="chapter_7" media-type="application/xhtml+xml"/>
+    <item href="text/apolo-8-ra-sahitya.xhtml" id="chapter_8" media-type="application/xhtml+xml"/>
+    <item href="text/ardhamudit-nayanko-katha.xhtml" id="chapter_9" media-type="application/xhtml+xml"/>
+    <item href="text/aabha-gardeko-saundaryashastra-ka.xhtml" id="chapter_10" media-type="application/xhtml+xml"/>
+    <item href="text/aabha-gardeko-saundaryashastra-kha.xhtml" id="chapter_11" media-type="application/xhtml+xml"/>
+    <item href="text/urmila-upadhayy-parichayako-navinikaran.xhtml" id="chapter_12" media-type="application/xhtml+xml"/>
+    <item href="text/ek-din-jo-bachiyo.xhtml" id="chapter_13" media-type="application/xhtml+xml"/>
+    <item href="text/khai-bujhidaina.xhtml" id="chapter_14" media-type="application/xhtml+xml"/>
+    <item href="text/gyalerima-ek-din.xhtml" id="chapter_15" media-type="application/xhtml+xml"/>
+    <item href="text/godhuli-sansar.xhtml" id="chapter_16" media-type="application/xhtml+xml"/>
+    <item href="text/janak-ra-pita-dubai.xhtml" id="chapter_17" media-type="application/xhtml+xml"/>
+    <item href="text/jivan-ek-pradhyapak.xhtml" id="chapter_18" media-type="application/xhtml+xml"/>
+    <item href="text/dash-barshapachi.xhtml" id="chapter_19" media-type="application/xhtml+xml"/>
+    <item href="text/padhne-tapasya.xhtml" id="chapter_20" media-type="application/xhtml+xml"/>
+    <item href="text/basibiyaloko-yatra.xhtml" id="chapter_21" media-type="application/xhtml+xml"/>
+    <item href="text/maun-abhibyakti.xhtml" id="chapter_22" media-type="application/xhtml+xml"/>
+    <item href="text/rahasyamaya-natakiyata.xhtml" id="chapter_23" media-type="application/xhtml+xml"/>
+    <item href="text/samaya.xhtml" id="chapter_24" media-type="application/xhtml+xml"/>
+    <item href="text/somras-swayam-ras.xhtml" id="chapter_25" media-type="application/xhtml+xml"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="nav.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="chapter_0"/>
+    <itemref idref="chapter_1"/>
+    <itemref idref="chapter_2"/>
+    <itemref idref="chapter_3"/>
+    <itemref idref="chapter_4"/>
+    <itemref idref="chapter_5"/>
+    <itemref idref="chapter_6"/>
+    <itemref idref="chapter_7"/>
+    <itemref idref="chapter_8"/>
+    <itemref idref="chapter_9"/>
+    <itemref idref="chapter_10"/>
+    <itemref idref="chapter_11"/>
+    <itemref idref="chapter_12"/>
+    <itemref idref="chapter_13"/>
+    <itemref idref="chapter_14"/>
+    <itemref idref="chapter_15"/>
+    <itemref idref="chapter_16"/>
+    <itemref idref="chapter_17"/>
+    <itemref idref="chapter_18"/>
+    <itemref idref="chapter_19"/>
+    <itemref idref="chapter_20"/>
+    <itemref idref="chapter_21"/>
+    <itemref idref="chapter_22"/>
+    <itemref idref="chapter_23"/>
+    <itemref idref="chapter_24"/>
+    <itemref idref="chapter_25"/>
+  </spine>
+</package>
